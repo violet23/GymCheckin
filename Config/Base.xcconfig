@@ -1,0 +1,6 @@
+// Shared build settings (committed).
+// Your own Team ID and bundle ID go in Config/Local.xcconfig, which git ignores.
+PRODUCT_BUNDLE_IDENTIFIER = io.github.violet23.gymcheckin
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
